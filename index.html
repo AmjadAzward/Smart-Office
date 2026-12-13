@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Office | Circuit simulator</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<header><nav><img src="favicon.svg" width="36" alt="">Smart Office<a href="#prototype">Prototype</a><a href="https://github.com/AmjadAzward/Smart-Office">GitHub ↗</a></nav></header>
+<main>
+<div class="row"><div><small>LOGIC SIMULATOR</small><h1>Office dashboard</h1></div><button id="reset">↺　Reset all</button></div>
+<p>Select a system and change its inputs to see how the circuit responds.</p>
+<section id="cards" aria-label="Systems"></section>
+<div class="grid">
+<article><div class="row"><h2 id="title"></h2><small>INPUTS</small></div>
+<div id="inputs"></div>
+<div id="result" class="row" aria-live="polite"></div>
+</article>
+<article><div class="row"><h2>Truth table</h2><a id="source" target="_blank">Original ↗</a></div>
+<div id="table"></div>
+</article>
+</div>
+<article id="prototype"><h2>Office prototype</h2><p>The physical model uses push buttons, 74HC logic chips and LEDs. This browser simulation follows the presentation’s truth tables.</p>
+<div class="grid"><img src="Images/WhatsApp Image 2025-06-19 at 11.50.02_08c516ad.jpg" alt="Two-storey office model with breadboards"><img src="Images/WhatsApp Image 2025-06-19 at 11.50.02_d95d2446.jpg" alt="Street lights and parking entrance"></div>
+<h3>Tinkercad circuits</h3><div id="links"></div></article>
+</main>
+<script src="app.js"></script>
+</html>

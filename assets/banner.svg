@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 210">
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101e3b"/><stop offset="1" stop-color="#3945c9"/></linearGradient></defs>
+<rect width="1100" height="210" rx="22" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif"><text x="54" y="107" fill="white" font-weight="700" font-size="74">Smart Office</text>
+<text x="58" y="157" fill="#84ffdc" font-size="19" letter-spacing="2">ELECTRONICS AND COMPUTER ARCHITECTURE</text></g>
+<g fill="none" stroke="#84ffdc" stroke-width="5"><path d="M720 64h80v82h-80zm80 0a41 41 0 0 1 0 82M841 105h185M720 84h-45l-35-35h-60M720 125h-45l-20 12h-5"/><circle cx="1036" cy="105" r="10"/><circle cx="570" cy="49" r="10"/><circle cx="640" cy="137" r="10"/></g></svg>
